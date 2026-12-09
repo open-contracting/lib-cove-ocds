@@ -1,8 +1,9 @@
 name: Auto-merge
-on: pull_request_target
+on: pull_request
 jobs:
   automerge:
     uses: open-contracting/.github/.github/workflows/automerge.yml@main
     permissions:
-      pull-requests: write
+      actions: write
       contents: write
+      pull-requests: write
